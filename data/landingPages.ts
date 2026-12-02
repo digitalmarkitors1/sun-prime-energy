@@ -169,57 +169,70 @@ export const landingPages: Record<string, LandingPageData> = {
     "eyebrow": "Solar subsidy advisory",
     "metaTitle": "Commercial Solar Subsidy in Delhi | Sunprime Energy Solutions",
     "metaDescription": "Get guidance on commercial and industrial solar subsidy eligibility, DISCOM approvals, net metering and documentation for projects in Delhi NCR.",
-    "h1Lead": "Your commercial solar power plant subsidy,",
-    "h1Highlight": "assessed and filed.",
-    "lead": "Sunprime helps Delhi and pan-India businesses understand their commercial solar power plant subsidy eligibility, capture accelerated-depreciation benefits, and clear DISCOM net-metering without the paperwork stalling the project.",
+    "h1Lead": "Your trusted partner for solar subsidy guidance and",
+    "h1Highlight": "smart solar solutions.",
+    "lead": "Installing a solar power plant helps businesses lower electricity costs, reduce dependence on the grid, and move towards a more sustainable future. But before you choose solar, it helps to understand which government schemes apply, what benefits they offer, and how to apply. Sunprime Energy Solutions guides businesses on solar policies, available industrial solar panel subsidies, and the right solution for their energy needs.",
     "intro": [
-      "A commercial solar power plant subsidy can meaningfully change project economics, but eligibility depends on your entity type, connection category, and how the system is designed and metered. Sunprime works as your subsidy and compliance partner, assessing which state and central subsidy schemes and capital or accelerated-depreciation benefits your project can genuinely claim — before you commit — so the financial case you plan around is one that will hold up.",
-      "The value most owners overlook is the paperwork itself. A solar plant only earns its incentives once DISCOM net-metering is sanctioned and statutory filings are cleared, and those approvals sit on the critical path. As an experienced solar subsidy consultant in Delhi, Sunprime prepares and files the documentation in-house — feasibility, load and metering data, net-metering applications, and depreciation-ready records — so approvals move in parallel with engineering rather than delaying commissioning.",
-      "We are honest about what applies to you. Rather than quote headline percentages that may not fit your case, our engineers and advisory team map your specific eligibility, model the after-incentive returns, and document everything your accountants and lenders need. Backed by 43 commissioned plants and 15,000+ kWp for clients including Havells, HPCL, and industrial and institutional users, we have handled DISCOM and statutory processes across ten states."
+      "A commercial solar power plant subsidy is financial support from the government to encourage businesses and organisations to install solar. It may come through central or state government schemes, tax benefits, or other incentives. Eligibility varies widely by business type, project size, location and the schemes available in your region.",
+      "The PM Surya Ghar Yojana is a central-government scheme for households and residential properties only. It does not apply to commercial properties, factories, offices or other businesses — simply installing rooftop solar does not make a business eligible. Businesses should look to incentives available under their state policies instead.",
+      "Industries consume large amounts of electricity to run machines and production units, which drives up bills. Solar lowers those bills over the long run, and an industrial solar panel subsidy — available under certain state or industrial programmes depending on location and eligibility — further reduces the cost of switching to clean energy.",
+      "Even without a direct subsidy, a well-sized solar plant can meaningfully cut electricity bills and reduce grid dependence — so the economics often stand on their own."
     ],
-    "benefitsHeading": "How Sunprime handles your solar subsidy and compliance",
+    "benefitsHeading": "How Sunprime helps you access solar benefits",
     "benefits": [
       {
-        "body": "We map your entity, connection category, and site against the state and central subsidy schemes and depreciation benefits that genuinely apply, so your financial case rests on incentives you can actually claim.",
-        "title": "Eligibility assessed before you commit"
+        "body": "We help you identify state government solar schemes and special industrial incentives that apply to your project and location.",
+        "title": "State schemes & incentives"
       },
       {
-        "body": "Our advisory team structures the project so your accountants can claim capital and accelerated-depreciation benefits, and we provide the documentation lenders and auditors expect for an industrial solar installation.",
-        "title": "Depreciation benefits captured"
+        "body": "Capture tax benefits such as accelerated depreciation, as per current tax rules, with documentation your finance team and auditors can rely on.",
+        "title": "Accelerated depreciation"
       },
       {
-        "body": "Net-metering sanction sits on the critical path. Sunprime prepares and files the applications and metering documentation directly, so approvals progress alongside engineering instead of delaying your plant.",
-        "title": "DISCOM net-metering handled in-house"
+        "body": "Guidance on net metering and other approved grid-connection options — net metering, open access or captive consumption.",
+        "title": "Net metering & grid options"
       },
       {
-        "body": "Feasibility records, load data, statutory filings, and subsidy documentation are managed by our own team, keeping compliance from stalling commissioning or holding up your commercial solar investment.",
-        "title": "Paperwork off the critical path"
+        "body": "We check your eligibility against scheme conditions and prepare the required bills, ownership details and project documents, so applications avoid mistakes and delays.",
+        "title": "Eligibility & documentation"
       },
       {
-        "body": "We model after-incentive returns on your actual figures rather than headline percentages, and hand over records your finance team and lenders can rely on for approvals.",
-        "title": "Honest, documented modelling"
+        "body": "As a Solar Subsidy Consultant in Delhi, our team guides commercial and industrial customers through the whole process, including applying for a Commercial Solar Power Plant Subsidy.",
+        "title": "Experienced subsidy consultants"
       }
     ],
     "faqs": [
       {
-        "a": "Commercial and industrial projects may access state and central subsidy schemes along with capital and accelerated-depreciation benefits, but eligibility depends on your entity, connection category, and system design. Sunprime assesses exactly what your project qualifies for before you commit. Request a free subsidy assessment to know your position.",
-        "q": "Is there a subsidy for a commercial solar power plant?"
+        "a": "No. There is no PM Surya Ghar subsidy for commercial and industrial units. However, businesses can explore state incentives and other financial benefits.",
+        "q": "Is there a commercial solar power plant subsidy under PM Surya Ghar?"
       },
       {
-        "a": "A subsidy consultant maps your eligibility, structures the project to capture depreciation benefits, and handles DISCOM net-metering and statutory filings. Sunprime does this in-house alongside engineering, so paperwork stays off the critical path and your incentives are documented for accountants and lenders.",
-        "q": "How does a solar subsidy consultant in Delhi help my business?"
+        "a": "No. PM Surya Ghar is purely a residential subsidy for eligible residential consumers. Commercial and industrial connections are not covered.",
+        "q": "Can businesses apply for the PM Surya Ghar Yojana?"
       },
       {
-        "a": "Industrial users can typically combine applicable subsidy schemes with accelerated-depreciation benefits, though the exact position depends on your load, tariff category, and metering. Rather than quote a fixed figure, Sunprime assesses your specific eligibility and models the after-incentive returns on your own numbers.",
-        "q": "What is the industrial solar panel subsidy for factories?"
+        "a": "Eligibility depends on the specific scheme. Businesses must meet the scheme's conditions and submit the necessary documents to claim the benefits.",
+        "q": "Who is eligible for a commercial solar subsidy?"
       },
       {
-        "a": "Yes. Sunprime prepares and files net-metering applications, load and metering documentation, and statutory paperwork in-house. Because these approvals sit on the critical path, handling them directly means sanctions move in parallel with engineering rather than delaying your plant's commissioning.",
-        "q": "Does Sunprime handle the DISCOM net-metering paperwork?"
+        "a": "Check through your state renewable-energy department, DISCOM or the relevant government portal, and review the latest scheme guidelines. Keep your documents ready — or have a Solar Subsidy Consultant in Delhi like Sunprime do it for you.",
+        "q": "How can I check solar panel subsidy eligibility?"
       },
       {
-        "a": "The honest answer is that it depends on your entity, connection category, and how the system is designed and metered — so Sunprime assesses your case first rather than promising a headline percentage. We then model realistic after-incentive returns. Book a free feasibility and subsidy assessment to see your numbers.",
-        "q": "How much subsidy will I actually receive on my solar plant?"
+        "a": "Identify an applicable scheme, confirm eligibility (business type, location, system capacity), gather documents like registration details, electricity bills and project reports, then submit through the authorised government department or portal and follow the steps to approval.",
+        "q": "How do I apply for a solar panel subsidy?"
+      },
+      {
+        "a": "Businesses may qualify for tax benefits such as depreciation, depending on current tax rules and their circumstances. Sunprime can help you understand what applies.",
+        "q": "Can businesses get tax benefits on solar power plants?"
+      },
+      {
+        "a": "Yes. Even without a subsidy, businesses can significantly cut electricity bills and reduce grid dependence. Actual savings depend on electricity use, system size, installation cost and local tariffs.",
+        "q": "Is a commercial solar power plant worth installing without a subsidy?"
+      },
+      {
+        "a": "We help businesses understand solar policies, check project requirements, explore available benefits, and prepare the documents needed to apply.",
+        "q": "How can Sunprime help with commercial solar subsidies?"
       }
     ],
     "related": [
@@ -301,57 +314,60 @@ export const landingPages: Record<string, LandingPageData> = {
     "eyebrow": "Solar EPC company Delhi",
     "metaTitle": "Solar EPC Company in Delhi | Sunprime Energy Solutions",
     "metaDescription": "End-to-end solar EPC in Delhi for commercial and industrial projects, covering design, procurement, construction, commissioning, compliance and O&M.",
-    "h1Lead": "The solar EPC company Delhi",
-    "h1Highlight": "builds around.",
-    "lead": "Sunprime Energy Solutions is a Delhi-based solar EPC company that engineers, procures, and constructs grid-tied solar plants under one accountable team — with over 15,000 kWp commissioned across 43 projects.",
+    "h1Lead": "Solar EPC company in Delhi for long-term yield and",
+    "h1Highlight": "bankable plants.",
+    "lead": "Sunprime Energy Solutions is the best solar EPC company in Delhi for long-term-focused project owners. As a Delhi-based turnkey solar EPC company, we develop, design and execute grid-tied solar projects for commercial, industrial and institutional clients across India. To date, we have installed over 43 projects with a combined capacity of 15,000+ kWp.",
     "intro": [
-      "A true solar EPC company owns the entire build — engineering, procurement, and construction — rather than reselling panels and subcontracting the rest. That distinction decides how your plant performs for the next twenty-five years. Sunprime has delivered turnkey EPC since 2016, sizing, designing, and commissioning solar systems that generate against real site conditions, not brochure figures. One team stays accountable from feasibility study to final grid synchronisation.",
-      "Fragmented vendors leave the gaps between design, supply, and installation as your problem to solve. When the dealer, the structural contractor, and the electrician answer to no single owner, delays and blame follow. As an integrated solar EPC company in Delhi, Sunprime carries structural analysis, electrical design, MEP coordination, DISCOM filings, and construction in-house, so the proposal you approve is the plant our own engineers hand over.",
-      "That accountability is written into our record — 43 commissioned plants and more than 15,000 kWp for clients including Havells, HPCL, and eight Delhi University colleges. Every system is built on a Tier-1 bill of materials: REC and Rhine Solar modules, SolarEdge and Delta inverters, Havells switchgear, and Solar-Log monitoring. We specify components for 25-year yield, then back them with in-house operations and maintenance."
+      "This vision lets us engineer differently. As reputed solar EPC contractors in Delhi, we model each project's energy generation during the design stage and select equipment to last beyond the warranty period. Real-world performance at the site takes precedence over theoretical brochure values — even if it makes our bid less competitive than the rest.",
+      "Our commercial solar EPC portfolio in Delhi includes clients like HPCL, Havells, Jaswant Cold Storage, Hansraj College, and Miranda House. As a company specialised in designing and executing solar power plant installations in Delhi, we use inputs from previous designs to configure your plant."
     ],
-    "benefitsHeading": "Why businesses choose Sunprime as their EPC partner",
+    "benefitsHeading": "Why owners choose Sunprime as their EPC partner",
     "benefits": [
       {
-        "body": "Engineering, procurement, and construction sit under a single owner at Sunprime, so nothing falls through the cracks between a panel dealer, a fabricator, and an electrical contractor.",
-        "title": "One accountable team, end to end"
+        "body": "A single point of contact across engineering, procurement and construction means you're spared the difficulty of resolving disputes between multiple vendors.",
+        "title": "One accountable team"
       },
       {
-        "body": "Structural analysis, electrical design, and MEP coordination are done by our own engineers — the proposal you approve is the plant we commission, not a subcontractor's interpretation of it.",
+        "body": "From structural to electrical to MEP design, we cover it all, so the plant we commission is exactly as per the approved design.",
         "title": "In-house design and MEP"
       },
       {
-        "body": "We engineer and build, we do not simply supply modules. That means your system is sized for your roof, your load, and your DISCOM connection, rather than whatever stock a dealer holds.",
-        "title": "Not a panel reseller"
+        "body": "Plants are sized to match the site's actual load profile, roof area and grid connection. We predict the generation potential before the contract is signed.",
+        "title": "Yield modelled before sale"
       },
       {
-        "body": "Forty-three commissioned plants for clients like Havells, HPCL, and Delhi University colleges give our engineers field data to design your plant for real generation, not theoretical output.",
-        "title": "Proven across marquee sites"
-      },
-      {
-        "body": "REC and Rhine Solar modules, SolarEdge and Delta inverters, and Havells switchgear are specified for long-term yield and warranty support, not the lowest upfront quote.",
+        "body": "Panels from REC and Rhine Solar, inverters from SolarEdge and Delta, and switchgear from Havells — with Solar-Log for monitoring.",
         "title": "Tier-1 bill of materials"
       }
     ],
     "faqs": [
       {
-        "a": "A solar EPC company handles engineering, procurement, and construction as one scope — design, component supply, structural and electrical work, DISCOM approvals, and commissioning. Sunprime delivers all of it in-house, so a single team is accountable from your feasibility study through to grid synchronisation and 25-year maintenance.",
-        "q": "What does a solar EPC company actually do?"
+        "a": "As a top solar EPC company in Delhi, we provide a comprehensive service spanning engineering, procurement and construction through to final testing, commissioning and handover.",
+        "q": "What does a solar EPC firm do?"
       },
       {
-        "a": "The best solar EPC company owns engineering and construction rather than reselling panels. Sunprime is an ISO 9001:2015-certified Delhi EPC firm with 15,000+ kWp across 43 commissioned plants, in-house design and MEP, a Tier-1 bill of materials, and 25-year operations and maintenance.",
-        "q": "Which is the best solar EPC company in Delhi?"
+        "a": "Look for in-house engineering and yield-modelling capability, a detailed bill of materials, experience with similar projects, and clear, easy-to-understand warranty and maintenance terms.",
+        "q": "How do I identify the best solar EPC company in Delhi?"
       },
       {
-        "a": "A dealer sells modules and leaves installation, structural work, and DISCOM filings to others. An EPC company like Sunprime engineers the whole plant, procures Tier-1 components, and constructs and commissions it under one contract — so accountability never fragments across multiple vendors.",
-        "q": "How is an EPC company different from a solar panel dealer?"
+        "a": "A dealer's scope is limited to supplying PV modules. An EPC contractor covers engineering design, procurement of all major components, installation, testing and commissioning of the plant.",
+        "q": "How is an EPC contractor different from a panel dealer?"
       },
       {
-        "a": "Yes. Sunprime delivers turnkey solar EPC — feasibility, in-house design, procurement, structural and electrical construction, DISCOM net-metering, and commissioning — then supports the plant for 25 years. You approve one proposal and receive one commissioned, monitored system. Request a free feasibility study to begin.",
-        "q": "Does Sunprime handle turnkey solar EPC projects?"
+        "a": "Yes. We are a reliable turnkey solar EPC company in Delhi, handling assessment, design, procurement, erection, testing and commissioning of the plant.",
+        "q": "Does Sunprime handle turnkey projects?"
       },
       {
-        "a": "Sunprime specifies a Tier-1 bill of materials with manufacturer warranties on modules and inverters, then adds in-house operations and maintenance — remote Solar-Log monitoring, performance checks, and preventive servicing — to protect generation across the plant's 25-year design life.",
-        "q": "What warranty and support does an EPC solar plant include?"
+        "a": "Tier-1 PV modules and inverters from REC, Rhine Solar, SolarEdge and Delta, switchgear from Havells, and Solar-Log for plant monitoring.",
+        "q": "Which components does Sunprime specify?"
+      },
+      {
+        "a": "Major components carry a manufacturer's warranty, and we provide online remote monitoring, performance assessment and routine maintenance.",
+        "q": "What support follows commissioning?"
+      },
+      {
+        "a": "During the feasibility stage we assess the subsidy policies that apply to your specific project.",
+        "q": "Is a subsidy available for solar plants?"
       }
     ],
     "related": [
