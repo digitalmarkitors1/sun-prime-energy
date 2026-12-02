@@ -59,43 +59,91 @@ export function LandingPage({ slug }: { slug: string }) {
         }
       />
 
-      {/* Overview */}
+      {/* Overview + content sections (a block can be a paragraph string or a
+          headed section object with paragraphs / bullets / numbered steps / note) */}
       <Section tone="paper" size="default" className="border-t border-line">
         <Container size="narrow">
-          <div className="space-y-6">
-            {data.intro.map((p, i) => (
-              <Reveal key={i} delay={i * 0.05}>
-                <p className={i === 0 ? "text-[19px] leading-relaxed text-ink/80" : "text-[16px] leading-relaxed text-ink/65"}>
-                  {p}
-                </p>
-              </Reveal>
-            ))}
+          <div className="space-y-10">
+            {data.intro.map((block, i) =>
+              typeof block === "string" ? (
+                <Reveal key={i} delay={Math.min(i * 0.04, 0.2)}>
+                  <p className={i === 0 ? "text-[19px] leading-relaxed text-ink/80" : "text-[16px] leading-relaxed text-ink/70"}>
+                    {block}
+                  </p>
+                </Reveal>
+              ) : (
+                <Reveal key={i} delay={0.05}>
+                  <div>
+                    <h2 className="text-balance text-[22px] font-semibold leading-snug tracking-tight md:text-[26px]">
+                      {block.heading}
+                    </h2>
+                    {block.body?.map((p, j) => (
+                      <p key={j} className="mt-4 text-[16px] leading-relaxed text-ink/70">
+                        {p}
+                      </p>
+                    ))}
+                    {block.bullets && block.bullets.length > 0 && (
+                      <ul className="mt-5 space-y-2.5">
+                        {block.bullets.map((b, j) => (
+                          <li key={j} className="flex gap-3 text-[15.5px] leading-relaxed text-ink/70">
+                            <span aria-hidden className="mt-2 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-amber" />
+                            <span>{b}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                    {block.steps && block.steps.length > 0 && (
+                      <ol className="mt-5 space-y-4">
+                        {block.steps.map((s, j) => (
+                          <li key={j} className="flex gap-4">
+                            <span aria-hidden className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-amber/10 text-[13px] font-semibold text-amber">
+                              {j + 1}
+                            </span>
+                            <div>
+                              <span className="text-[15.5px] font-semibold tracking-tight text-ink">{s.title}</span>
+                              <p className="mt-1 text-[15px] leading-relaxed text-ink/65">{s.body}</p>
+                            </div>
+                          </li>
+                        ))}
+                      </ol>
+                    )}
+                    {block.note && (
+                      <p className="mt-5 rounded-md border-l-2 border-amber/40 bg-mist/60 px-4 py-3 text-[14px] italic leading-relaxed text-ink/60">
+                        {block.note}
+                      </p>
+                    )}
+                  </div>
+                </Reveal>
+              ),
+            )}
           </div>
         </Container>
       </Section>
 
       {/* Benefits */}
-      <Section tone="sky" size="default" className="border-t border-line">
-        <Container>
-          <div className="max-w-2xl">
-            <Reveal>
-              <Eyebrow>Why Sunprime</Eyebrow>
-            </Reveal>
-            <Reveal delay={0.05} as="h2" className="mt-5 text-balance text-[30px] font-semibold leading-[1.1] tracking-tight md:text-[42px]">
-              {data.benefitsHeading}
-            </Reveal>
-          </div>
-          <ul className="mt-10 grid gap-px overflow-hidden rounded-sm bg-line md:mt-14 md:grid-cols-2 lg:grid-cols-3">
-            {data.benefits.map((b, i) => (
-              <Reveal key={b.title} delay={(i % 3) * 0.05} as="li" className="block bg-paper p-6 md:p-7">
-                <span aria-hidden className="block h-px w-8 bg-amber/80" />
-                <h3 className="mt-5 text-[17px] font-semibold leading-snug tracking-tight">{b.title}</h3>
-                <p className="mt-3 text-[14.5px] leading-relaxed text-ink/65">{b.body}</p>
+      {data.benefits.length > 0 && (
+        <Section tone="sky" size="default" className="border-t border-line">
+          <Container>
+            <div className="max-w-2xl">
+              <Reveal>
+                <Eyebrow>Why Sunprime</Eyebrow>
               </Reveal>
-            ))}
-          </ul>
-        </Container>
-      </Section>
+              <Reveal delay={0.05} as="h2" className="mt-5 text-balance text-[30px] font-semibold leading-[1.1] tracking-tight md:text-[42px]">
+                {data.benefitsHeading}
+              </Reveal>
+            </div>
+            <ul className="mt-10 grid gap-px overflow-hidden rounded-sm bg-line md:mt-14 md:grid-cols-2 lg:grid-cols-3">
+              {data.benefits.map((b, i) => (
+                <Reveal key={b.title} delay={(i % 3) * 0.05} as="li" className="block bg-paper p-6 md:p-7">
+                  <span aria-hidden className="block h-px w-8 bg-amber/80" />
+                  <h3 className="mt-5 text-[17px] font-semibold leading-snug tracking-tight">{b.title}</h3>
+                  <p className="mt-3 text-[14.5px] leading-relaxed text-ink/65">{b.body}</p>
+                </Reveal>
+              ))}
+            </ul>
+          </Container>
+        </Section>
+      )}
 
       {/* Proof — delivered projects */}
       <Section tone="paper" size="default" className="border-t border-line">

@@ -4,6 +4,14 @@
 export type LandingBenefit = { title: string; body: string };
 export type LandingFAQ = { q: string; a: string };
 export type LandingSector = "Commercial" | "Industrial" | "Institutional" | "Residential";
+export type LandingSection = {
+  heading: string;
+  body?: string[];
+  bullets?: string[];
+  steps?: { title: string; body: string }[];
+  note?: string;
+};
+export type LandingBlock = string | LandingSection;
 
 export type LandingPageData = {
   slug: string;
@@ -14,7 +22,7 @@ export type LandingPageData = {
   h1Lead: string;
   h1Highlight: string;
   lead: string;
-  intro: string[];
+  intro: LandingBlock[];
   benefitsHeading: string;
   benefits: LandingBenefit[];
   sector?: LandingSector;
@@ -171,36 +179,120 @@ export const landingPages: Record<string, LandingPageData> = {
     "metaDescription": "Get guidance on commercial and industrial solar subsidy eligibility, DISCOM approvals, net metering and documentation for projects in Delhi NCR.",
     "h1Lead": "Your trusted partner for solar subsidy guidance and",
     "h1Highlight": "smart solar solutions.",
-    "lead": "Installing a solar power plant helps businesses lower electricity costs, reduce dependence on the grid, and move towards a more sustainable future. But before you choose solar, it helps to understand which government schemes apply, what benefits they offer, and how to apply. Sunprime Energy Solutions guides businesses on solar policies, available industrial solar panel subsidies, and the right solution for their energy needs.",
+    "lead": "Installing a solar power plant can help businesses lower electricity costs, reduce their dependence on grid power and move towards a more sustainable future. Whether you run a factory, office, manufacturing unit, hotel or commercial building, switching to solar energy can be a smart step towards meeting your business's energy needs more efficiently. However, understanding government policies and financial support is crucial before choosing a solar power plant. Businesses need to know which government schemes are available, what benefits they offer and how to apply for the commercial solar power plant subsidy. At Sunprime Energy Solutions, we guide businesses on solar policies, available industrial solar panel subsidies and the right solar solutions to meet their energy needs.",
     "intro": [
-      "A commercial solar power plant subsidy is financial support from the government to encourage businesses and organisations to install solar. It may come through central or state government schemes, tax benefits, or other incentives. Eligibility varies widely by business type, project size, location and the schemes available in your region.",
-      "The PM Surya Ghar Yojana is a central-government scheme for households and residential properties only. It does not apply to commercial properties, factories, offices or other businesses — simply installing rooftop solar does not make a business eligible. Businesses should look to incentives available under their state policies instead.",
-      "Industries consume large amounts of electricity to run machines and production units, which drives up bills. Solar lowers those bills over the long run, and an industrial solar panel subsidy — available under certain state or industrial programmes depending on location and eligibility — further reduces the cost of switching to clean energy.",
-      "Even without a direct subsidy, a well-sized solar plant can meaningfully cut electricity bills and reduce grid dependence — so the economics often stand on their own."
-    ],
-    "benefitsHeading": "How Sunprime helps you access solar benefits",
-    "benefits": [
       {
-        "body": "We help you identify state government solar schemes and special industrial incentives that apply to your project and location.",
-        "title": "State schemes & incentives"
+        "body": [
+          "A commercial solar power plant subsidy is a financial support provided by the government to encourage businesses and organisations to install solar power systems. Industrial solar panel subsidy is either made available through central or state government schemes, tax benefits or other incentives. The government usually supports households through the PM Surya Ghar Yojana Subsidy. Businesses and industries should check their state government policies, DISCOM rules and other available benefits before investing in a solar project."
+        ],
+        "note": "Solar panel subsidy eligibility varies greatly based on the type of business and available government schemes in your region.",
+        "heading": "Understanding commercial solar power plant subsidy — what is it"
       },
       {
-        "body": "Capture tax benefits such as accelerated depreciation, as per current tax rules, with documentation your finance team and auditors can rely on.",
-        "title": "Accelerated depreciation"
+        "body": [
+          "Businesses can explore various government schemes and state solar policies to find available Solar Panel Subsidy in India and other financial benefits. The benefits and eligibility criteria for solar incentives depend on the location, project size, business type and solar system installed.",
+          "Sunprime Energy Solutions can help businesses to access solar-related benefits through:"
+        ],
+        "note": "Businesses should check the latest government rules and guidelines before investing in a solar power plant as the rules, eligibility criteria and benefits may vary from state to state.",
+        "bullets": [
+          "State government solar schemes and incentives.",
+          "Special solar incentives for industries.",
+          "Tax benefits through accelerated depreciation, as per current tax rules.",
+          "Net metering and other approved grid connection options."
+        ],
+        "heading": "Government solar panel subsidy for commercial buildings"
       },
       {
-        "body": "Guidance on net metering and other approved grid-connection options — net metering, open access or captive consumption.",
-        "title": "Net metering & grid options"
+        "body": [
+          "The PM Surya Ghar Yojana Subsidy is a central government initiative for households and residential properties. This scheme provides financial support to only eligible households for installing rooftop solar panels. It is purely a residential subsidy and does not apply to commercial properties, factories, offices and other businesses. Simply installing rooftop solar panels does not make a business eligible for the PM Surya Ghar scheme. Businesses should look for other government incentives and solar benefits available under their state policies."
+        ],
+        "heading": "PM Surya Ghar Yojana subsidy: does it apply to commercial properties?"
       },
       {
-        "body": "We check your eligibility against scheme conditions and prepare the required bills, ownership details and project documents, so applications avoid mistakes and delays.",
-        "title": "Eligibility & documentation"
+        "body": [
+          "Industries use a lot of electricity to run machines, equipment and production units, which significantly increases their electricity bills. Installing solar panels can help businesses lower their utility bills and save money in the long run. An industrial solar panel subsidy helps businesses reduce electricity costs and use clean energy. These subsidies are available to businesses under certain state government schemes or industrial programmes, depending on the location and eligibility rules."
+        ],
+        "heading": "Why choose an industrial solar panel subsidy?"
       },
       {
-        "body": "As a Solar Subsidy Consultant in Delhi, our team guides commercial and industrial customers through the whole process, including applying for a Commercial Solar Power Plant Subsidy.",
-        "title": "Experienced subsidy consultants"
+        "body": [
+          "Things to check before applying for industrial solar benefits:"
+        ],
+        "note": "Even if a business doesn't get a direct subsidy, it can still benefit from solar power panels by saving on electricity bills in the long run.",
+        "bullets": [
+          "Industrial category.",
+          "Electricity connection.",
+          "Location of the industrial facility.",
+          "Type and capacity of the proposed solar plant.",
+          "Applicable state renewable energy policies.",
+          "Available tax benefits and financial incentives.",
+          "Net metering, open access or captive consumption rules."
+        ],
+        "heading": "Important considerations for commercial solar power plant subsidy"
+      },
+      {
+        "body": [
+          "Eligibility for solar panel subsidy depends on the scheme. Businesses applying for commercial and industrial solar panels should meet the following conditions:"
+        ],
+        "note": "Businesses should check their eligibility and state incentives before investing in solar, or else collaborate with a reliable Solar Subsidy Consultant in Delhi.",
+        "bullets": [
+          "Consumer Category: Business or industrial unit must be eligible under the scheme.",
+          "Project Location: Your business should be located in a state where the scheme is applicable.",
+          "Solar Plant Capacity: The system capacity must match the scheme's requirements.",
+          "Approved Equipment: Businesses should meet the scheme's equipment and technical requirements.",
+          "Application Documents: Businesses should have the required bills, ownership details and project documents.",
+          "Scheme Conditions: Businesses must follow the specified conditions and timelines."
+        ],
+        "heading": "Solar panel subsidy eligibility: who can apply?"
+      },
+      {
+        "body": [
+          "The application process depends on the available scheme and solar system. Here are the basic steps to follow:"
+        ],
+        "note": "The application process may differ from one scheme to another. Sunprime Energy Solutions can help businesses understand the requirements, prepare the necessary documents and avoid mistakes and delays.",
+        "steps": [
+          {
+            "body": "Check for central or state solar benefits available to businesses and industries.",
+            "title": "Check available government schemes"
+          },
+          {
+            "body": "Check the project size, business type, location and other conditions required under the scheme.",
+            "title": "Check your eligibility"
+          },
+          {
+            "body": "Choose a solar system that suits your energy needs, available space and budget.",
+            "title": "Choose the right solar system"
+          },
+          {
+            "body": "Keep your bills, business details and project documents ready well in advance.",
+            "title": "Prepare the required documents"
+          },
+          {
+            "body": "Apply through the relevant government or DISCOM portal as required under the scheme.",
+            "title": "Submit your application"
+          },
+          {
+            "body": "If your scheme requires an inspection before approval, get it done well in time.",
+            "title": "Complete inspection and get approval"
+          },
+          {
+            "body": "Once approved, claim the eligible subsidy or tax benefits as per the scheme guidelines.",
+            "title": "Claim the available benefits"
+          }
+        ],
+        "heading": "Steps to apply for solar panel subsidy"
+      },
+      {
+        "body": [
+          "Understanding solar policies, checking eligibility and preparing the required documents can be challenging, especially for businesses applying for the first time. That's when a professional solar subsidy consultant can help. Sunprime Energy Solutions is a renowned Solar Subsidy Consultant in Delhi. We help businesses understand available solar benefits, check their eligibility and complete the required documentation.",
+          "Sunprime Energy Solutions helps commercial and industrial customers understand their solar project requirements and explore applicable government incentives. We have a team of highly experienced solar professionals who can help businesses through the process, including applying for Commercial Solar Power Plant Subsidy. Whether you are looking for a rooftop solar installation for your office or a large solar power plant for an industrial unit, we can help you understand your options before you invest.",
+          "Sunprime Energy Solutions — making the switch to solar energy simple, smooth and hassle-free for businesses."
+        ],
+        "heading": "Why choose Sunprime Energy Solutions?"
       }
     ],
+    "benefitsHeading": "How Sunprime helps you access solar benefits",
+    "benefits": [],
     "faqs": [
       {
         "a": "No. There is no PM Surya Ghar subsidy for commercial and industrial units. However, businesses can explore state incentives and other financial benefits.",
@@ -319,7 +411,33 @@ export const landingPages: Record<string, LandingPageData> = {
     "lead": "Sunprime Energy Solutions is the best solar EPC company in Delhi for long-term-focused project owners. As a Delhi-based turnkey solar EPC company, we develop, design and execute grid-tied solar projects for commercial, industrial and institutional clients across India. To date, we have installed over 43 projects with a combined capacity of 15,000+ kWp.",
     "intro": [
       "This vision lets us engineer differently. As reputed solar EPC contractors in Delhi, we model each project's energy generation during the design stage and select equipment to last beyond the warranty period. Real-world performance at the site takes precedence over theoretical brochure values — even if it makes our bid less competitive than the rest.",
-      "Our commercial solar EPC portfolio in Delhi includes clients like HPCL, Havells, Jaswant Cold Storage, Hansraj College, and Miranda House. As a company specialised in designing and executing solar power plant installations in Delhi, we use inputs from previous designs to configure your plant."
+      {
+        "body": [
+          "Our commercial solar EPC portfolio in Delhi includes top clients like HPCL, Havells, Jaswant Cold Storage, Hansraj College, and Miranda House, among others. As a company specialised in designing and executing solar power plant installations in Delhi, we use inputs from previous designs to configure your plant."
+        ],
+        "heading": "Projects built across Delhi NCR"
+      },
+      {
+        "body": [
+          "Each stage of the project is supervised by a project lead and signed off upon completion."
+        ],
+        "bullets": [
+          "Site assessment covering survey, shadow study, and structural review",
+          "Engineering and design with yield model, single-line diagrams, and BOQ",
+          "Approvals including DISCOM filings, net metering, and CEIG or CEA clearances",
+          "Subsidy assessment, applications, and disbursement support",
+          "Procurement of Tier-1 components direct from OEMs",
+          "Construction, testing, commissioning, and handover",
+          "O&M with remote monitoring and a performance-based SLA"
+        ],
+        "heading": "Our engagement process from feasibility to handover"
+      },
+      {
+        "body": [
+          "Send your site details to Sunprime, the best solar power plant installation company in Delhi. After assessment, we will send a detailed feasibility report within one business day, which includes yield analysis, a bill of materials and an execution schedule. To set up a plant that generates electricity for several decades, a customer must think ahead. Contact us at +91 98181 00758 or md@sunpesolutions.com for business enquiries."
+        ],
+        "heading": "Start your solar project with Sunprime"
+      }
     ],
     "benefitsHeading": "Why owners choose Sunprime as their EPC partner",
     "benefits": [

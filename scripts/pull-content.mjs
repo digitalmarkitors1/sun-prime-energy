@@ -55,6 +55,14 @@ const HEADER =
 const LANDING_TYPES = `export type LandingBenefit = { title: string; body: string };
 export type LandingFAQ = { q: string; a: string };
 export type LandingSector = "Commercial" | "Industrial" | "Institutional" | "Residential";
+export type LandingSection = {
+  heading: string;
+  body?: string[];
+  bullets?: string[];
+  steps?: { title: string; body: string }[];
+  note?: string;
+};
+export type LandingBlock = string | LandingSection;
 
 export type LandingPageData = {
   slug: string;
@@ -65,7 +73,7 @@ export type LandingPageData = {
   h1Lead: string;
   h1Highlight: string;
   lead: string;
-  intro: string[];
+  intro: LandingBlock[];
   benefitsHeading: string;
   benefits: LandingBenefit[];
   sector?: LandingSector;
