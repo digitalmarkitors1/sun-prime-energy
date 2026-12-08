@@ -340,57 +340,83 @@ export const landingPages: Record<string, LandingPageData> = {
     "eyebrow": "Delhi solar company",
     "metaTitle": "Solar Company in Delhi | Sunprime Energy Solutions",
     "metaDescription": "Sunprime Energy Solutions delivers rooftop and industrial solar projects in Delhi, with in-house engineering, EPC, approvals, commissioning and O&M.",
-    "h1Lead": "The solar company Delhi",
-    "h1Highlight": "trusts with its rooftops.",
-    "lead": "Sunprime Energy Solutions is a Delhi-based solar EPC company that has engineered, built, and commissioned over 15,000 kWp of grid-tied rooftop solar for the capital's institutions, businesses, and homes.",
+    "h1Lead": "Your reliable solar company in",
+    "h1Highlight": "Delhi.",
+    "lead": "Are you looking for a reliable Solar Company in Delhi which can help you in reducing your electricity bill through smart system design, self-consumption and net metering while providing an efficient and clean energy solution for the future?",
     "intro": [
-      "Choosing a solar company in Delhi is a twenty-five-year decision, not a one-time purchase. The panels are only as good as the engineering beneath them — the structural design, the cable sizing, the net-metering paperwork, and the maintenance that keeps generation from drifting year after year. Since 2016, Sunprime has treated every rooftop as a long-term asset rather than a quick sale.",
-      "That approach is visible in who trusts us. Eight Delhi University colleges — including Hindu, Hansraj, Miranda House, and St. Stephen's — along with Havells, HPCL, and Indraprastha Gas have chosen Sunprime to build their solar plants. Across 43 commissioned projects, the work is engineered and executed in-house, so one accountable team owns the outcome from feasibility to commissioning.",
-      "For a Delhi property, that means net-metering-compliant designs tuned to BSES and Tata Power-DDL requirements, Tier-1 modules and inverters, and an O&M relationship that protects your generation for the full life of the plant."
+      "Sunprime Energy Solutions provides professionally engineered Solar Power systems for homes, commercial spaces, industries and institutional Properties. We are an ISO 9001:2015 Certified Company and understand the benefits of solar energy clearly. We take care of every step from initial site visits and customized designs to installation and ongoing maintenance, making the transition to solar very smooth. We started with a vision to provide clean and affordable energy to every home and commercial space in India. Our Solar Power systems have been designed using the latest technology and offer unparalleled opportunities of growth in every corner of the country.",
+      "The major advantage of having a solar power plant installed is that one can generate their own electricity, thus being less dependent on the grid. This allows businesses to better manage the ever-increasing cost of electricity and save money. With Delhi receiving ample hours of direct sunlight throughout the year, roof-top solar power plants offer an effective way to generate electricity, make better use of available roof space, and support energy efficiency and environmental sustainability.",
+      "The overall success of a solar power plant depends upon many different aspects, which range from the solar plant's location to its system configuration and equipment. We have vast experience in setting up solar plants in India allowing businesses to use solar energy as a long-term solution to reduce costs. We have over 15,000 kWp of Solar Capacity engineered, built and commissioned in Delhi NCR & other parts of India. We focus on building robust solar assets using good quality components, in-house engineering & professional execution and aim to rapidly transform India's energy landscape.",
+      {
+        "body": [
+          "We provide customized Solar Panel Installation in Delhi and end-to-end solutions for homes, commercial spaces, and industries.",
+          "As a Commercial Solar Company in Delhi, we help offices, hotels, educational institutions, hospitals, and commercial establishments reduce their dependence on grid electricity and ensure a seamless switch to solar energy. We combine the latest technology with years of experience to deliver reliable and sustainable solar energy and mark a significant step in our sustainability journey.",
+          "As an Industrial Solar Company in Delhi, we develop rooftop solar plants for manufacturing facilities, warehouses, and other industrial properties with considerable energy consumption and continuous business operations.",
+          "Our services also cover residential rooftop installations. Whether you need Solar Panels in Delhi for your home or a large-capacity industrial plant, we assess your available roof area, electricity consumption and structural requirements to recommend solar energy solutions tailored for maximum efficiency and value. We also evaluate these factors to recommend solar energy solutions that help businesses save money, protect the planet, and achieve maximum efficiency and value."
+        ],
+        "heading": "Solar Panel Installation in Delhi for Every Requirement"
+      },
+      {
+        "body": [
+          "Solar energy is becoming a significant part of clean and renewable power generation. One can frequently see solar panels on roofs in residential, commercial and industrial areas. Sunprime is a trusted Solar EPC Company in Delhi, offering integrated Solar Installation Services in Delhi. Our services include site assessment, solar power system design, equipment procurement, installation, commissioning, government approvals, subsidies, net metering and ongoing maintenance.",
+          "As an experienced Rooftop Solar Company in Delhi, we help businesses harvest clean solar energy while significantly cutting down on rising electricity costs. We focus on system efficiency, structural safety, long-term energy generation and energy independence. We specialize in providing high-efficiency and customised solutions as a dependable Solar Solutions Provider in Delhi.",
+          "Get in touch with Sunprime Energy Solutions to discuss the most suitable solar solution for your property, understand how to seamlessly transition from grid electricity to solar energy, and receive a feasibility study."
+        ],
+        "heading": "Complete Solar EPC and Installation Services"
+      },
+      "Installing a solar system is one of the smartest long-term investments for businesses. So businesses should choose the solar company wisely. However, choosing the Best Solar Company in Delhi involves more than comparing installation prices. The quality of engineering, equipment, installation, solar panel performance, energy savings, and reliable after-sales support determines how efficiently a solar plant performs over its operational life."
     ],
-    "benefitsHeading": "Why Delhi chooses Sunprime for solar",
+    "benefitsHeading": "Why Choose Sunprime as Your Solar Company in Delhi?",
     "benefits": [
       {
-        "body": "Net-metering designs tuned to BSES and Tata Power-DDL requirements, with DISCOM filings and statutory clearances handled in-house so approvals never stall your project.",
-        "title": "Rooted in Delhi's grid"
+        "body": "Our team handles structural assessments, electrical designs, shadow analysis, and solar yield calculations to develop reliable solar power systems suited to individual site requirements such as homes, offices and industries.",
+        "title": "In-house Engineering"
       },
       {
-        "body": "Structural analysis, electrical design, and construction are done by our own team — the proposal you approve is the plant we commission.",
-        "title": "In-house engineering, not resale"
+        "body": "We use Tier-1 solar modules, reliable inverters, and quality electrical components to support consistent energy generation, which makes us the most established and reliable solar brand.",
+        "title": "Quality Components"
       },
       {
-        "body": "Forty-three commissioned plants across colleges, industry, and homes give us the field data to size your system for real Delhi conditions.",
-        "title": "A 15,000+ kWp track record"
+        "body": "From feasibility studies and approvals to procurement, installation, testing, and commissioning, we manage every stage of project execution to provide sustainable and high-efficiency energy solutions for a cleaner future.",
+        "title": "Complete EPC Services"
       },
       {
-        "body": "REC and Rhine Solar modules, SolarEdge and Delta inverters, and Havells switchgear — specified for 25-year yield, not lowest upfront cost.",
-        "title": "Tier-1 bill of materials"
+        "body": "We empower the capital's residents and businesses to harness the sun's power while handling DISCOM coordination, net-metering applications and applicable statutory clearances for smooth installation.",
+        "title": "Net Metering Assistance"
       },
       {
-        "body": "Remote monitoring, performance-ratio SLAs, and preventive maintenance keep your plant producing long after the panels are installed.",
-        "title": "Generation protected for 25 years"
+        "body": "As a trusted renewable power generation company, we offer remote monitoring, performance tracking and preventative maintenance of solar equipment to ensure reliable solar power system performance over the long term.",
+        "title": "Long-Term Maintenance"
       }
     ],
     "faqs": [
       {
-        "a": "The best solar company is the one that engineers for long-term generation and stands behind it. Sunprime is an ISO 9001-certified Delhi EPC firm with 15,000+ kWp across 43 projects, in-house design and EPC, and 25-year O&M. We recommend comparing on engineering depth and O&M track record, not just price per watt.",
-        "q": "Which is the best solar company in Delhi?"
+        "a": "Whether you are planning to install rooftop solar at home or in a commercial space, don't compare solar companies on price alone. Before choosing a Solar Company in Delhi, compare their Project Experience, Engineering Capability, Quality of Equipment, Installation Expertise and After Sales Maintenance Support.",
+        "q": "How do I choose the best solar company in Delhi?"
       },
       {
-        "a": "Cost depends on system size, rooftop type, and whether you choose on-grid or hybrid. A well-engineered rooftop typically recovers its capex within its early years, after which generation is effectively free against a 25-year asset life. Sunprime models the exact payback for each site — request a free feasibility study.",
+        "a": "With electricity tariffs in major cities reaching high levels, investing in a solar power system is worth considering. The cost of solar panel installation in Delhi is based on the system size, roof top condition, equipment & installation details. With a recent increase in the use of solar panels across the world, the importance of a solar site survey before the installation cannot be underemphasized. A site assessment, the system design that you choose and grid commissioning also help determine the estimated project cost.",
         "q": "How much does solar panel installation in Delhi cost?"
       },
       {
-        "a": "Yes. Net-metering with BSES and Tata Power-DDL, along with statutory clearances, is handled in-house and kept off your project's critical path so commissioning stays on schedule.",
-        "q": "Do you handle net-metering approvals with the DISCOM?"
+        "a": "Yes, we are a leader in the Solar Panel Installation industry and design as well as install Rooftop Solar Systems on Commercial Buildings, Manufacturing Facilities, Warehouses, Schools etc. We transform unused commercial roofs into a powerful, cost-saving energy asset and deliver expertly installed, scalable commercial rooftop solar solutions.",
+        "q": "Does Sunprime provide commercial and industrial solar solutions?"
       },
       {
-        "a": "We specify Tier-1 modules from REC Solar and Rhine Solar, inverters from SolarEdge and Delta Electronics, and Havells switchgear — a bill of materials chosen for 25-year performance rather than lowest upfront price.",
-        "q": "What solar panel brands does Sunprime install in Delhi?"
+        "a": "Yes we do assist with net metering approvals, technical checks, and grid connection steps required by your local power distribution company (DISCOM). We also take care of Net Metering Applications & Statutory Approvals (as applicable for BSES/Tata Power-DDL).",
+        "q": "Does Sunprime handle net-metering approvals?"
       },
       {
-        "a": "We deliver across Delhi NCR and pan-India, including Haryana, Punjab, Uttar Pradesh, Rajasthan, and beyond. Our head office is in Nehru Place, New Delhi.",
-        "q": "Which areas around Delhi do you serve?"
+        "a": "We select Quality Solar Modules from REC Solar, Rhine Solar, Inverters from SolarEdge, Delta Electronics & Havells Switchgear.",
+        "q": "Which solar panel brands does Sunprime use?"
+      },
+      {
+        "a": "Solar PV systems are designed for long-term operation, helping businesses meet growing energy demands, manage rising electricity costs, and support the increasing focus on clean energy. Solar modules generally carry performance warranties of up to 25 years, depending on the manufacturer and product.",
+        "q": "How long does a rooftop solar system last?"
+      },
+      {
+        "a": "Yes, we undertake solar projects in Delhi NCR and other states like Haryana, Punjab, UP, Rajasthan etc. Our solar panel systems are designed to deliver reliable performance while meeting applicable warranty requirements.",
+        "q": "Does Sunprime provide solar installation services outside Delhi?"
       }
     ],
     "related": [
@@ -635,59 +661,92 @@ export const landingPages: Record<string, LandingPageData> = {
     "eyebrow": "Hospital rooftop solar",
     "metaTitle": "Hospital Rooftop Solar in Delhi | Sunprime Energy Solutions",
     "metaDescription": "Rooftop solar solutions for hospitals and healthcare facilities in Delhi, designed around load profiles, roof conditions, compliance and reliable long-term generation.",
-    "h1Lead": "Hospital rooftop solar built for",
-    "h1Highlight": "round-the-clock care.",
-    "lead": "Sunprime Energy Solutions designs and commissions grid-tied hospital rooftop solar in Delhi that offsets heavy daytime demand, lowers running costs, and integrates safely with your existing DG and UPS backup.",
+    "h1Lead": "Solar installation for hospitals in Delhi, engineered for",
+    "h1Highlight": "yield and bankability.",
+    "lead": "Hospitals operate continuously throughout the day, therefore, electricity turns out to be one of their most significant and least variable expenses. Sunprime Energy Solutions is a reliable and reputed EPC company that provides solar installation for hospitals in Delhi and other facilities, and designs, builds and operates these systems based on the actual load of each facility.",
     "intro": [
-      "Hospitals and healthcare facilities run every hour of the day, and their largest electricity draw — diagnostics, HVAC, lifts, lighting, and cooling — falls squarely in daylight hours. That daytime load is exactly what rooftop solar offsets best. Our solar installation for hospitals in Delhi is engineered around your real demand profile so generation lands when consumption peaks, trimming grid dependence and opex without touching clinical uptime.",
-      "Safety and continuity govern every design decision we make on a healthcare site. Grid-tied solar works alongside your diesel generators and UPS rather than replacing them, so critical circuits stay protected. Our in-house team handles structural analysis, cable routing, and phased installation to keep wards, operation theatres, and emergency services running while the plant is built above them.",
-      "As an ISO 9001:2015-certified EPC firm with 15,000+ kWp and 43 commissioned plants, Sunprime brings Tier-1 equipment and disciplined execution to solar for hospitals and healthcare facilities. REC and Rhine Solar modules, SolarEdge and Delta inverters, Havells switchgear, and Solar-Log monitoring are specified for 25-year yield, then backed by our own long-term operations and maintenance."
+      "We collaborate with businesses to enable them to operate in a glitch-free manner. Prior to selling each plant, we use a yield model on it. In addition, each bill of materials has a specification that allows us to provide support for that item throughout the warranty period. This does not necessarily give you the lowest price per watt, but it will give your board numbers they can stand behind when presenting them to lenders and auditors.",
+      {
+        "body": [
+          "The client base of hospital solar installation company in Delhi, Sunprime includes industrial and institutional clients such as HPCL, Havells, Jaswant Cold Storage, Hansraj College, and Miranda House. We have installed over 40 solar power plants, with a total installed capacity of more than 15,000 KWP. Hospitals often have similarities as compared to other institutions in terms of rooftops, continuous day load and strict requirements for system availability."
+        ],
+        "heading": "Projects Built Across Delhi NCR"
+      },
+      {
+        "body": [
+          "Each phase of the project has a designated project lead and cannot be completed without the lead's approval. A solar power project for a hospital generally follows the below process."
+        ],
+        "bullets": [
+          "Site assessment with survey, shadow study and structural review",
+          "Engineering and design with yield model, single-line diagrams and BOQ",
+          "Approvals including DISCOM filings, net metering and CEIG or CEA clearances",
+          "Subsidy assessment, applications and disbursement support",
+          "Procurement of Tier-1 components direct from OEMs",
+          "Construction, testing, commissioning and handover",
+          "O&M with remote monitoring and a performance-based SLA"
+        ],
+        "heading": "From Feasibility to Handover"
+      },
+      "As with any project of this nature, hospital solar panel installation cost varies with various parameters, and we provide prices only after completing a site survey. The feasibility report estimates output, details components of the system and the project schedule which would aid the hospital's finance team in assessing the economic viability of hospital rooftop solar installation.",
+      {
+        "body": [
+          "Clients need to send us a few basic details related to their business, and Sunprime will provide a feasibility study with a yield estimate, bill of materials and an approximate project completion time, including setup of net metering.",
+          "A hospital operates long term and so should its power generation. A plant, using the right components, with appropriate oversight can easily provide decades of service to your facility.",
+          "For any business inquiries, feel free to call us at +91 98181 00758 or write us an email at md@sunpesolutions.com."
+        ],
+        "heading": "Strengthen Your Hospital Solar Applications With Sunprime"
+      },
+      "At Sunprime, our four practices of commercial solar installation for hospitals determine our uniqueness among healthcare and other institutional service providers."
     ],
-    "benefitsHeading": "Why Delhi hospitals choose Sunprime",
+    "benefitsHeading": "Why Hospitals Choose Sunprime as an EPC Partner",
     "benefits": [
       {
-        "body": "We model your actual consumption profile so generation peaks with diagnostics, HVAC, and cooling — offsetting the exact demand that drives your daytime electricity bill.",
-        "title": "Sized for daytime clinical load"
+        "body": "Dealing with solar power systems for healthcare facilities leads to lots of disputes, which makes a single point of contact for engineering, procurement, and construction essential.",
+        "title": "One Accountable Team"
       },
       {
-        "body": "Grid-tied solar integrates with your existing backup so critical circuits stay protected. Nothing in our design compromises the continuity your emergency and ICU loads depend on.",
-        "title": "Safe alongside DG and UPS"
+        "body": "Since we house our structural, electrical, and MEP designs in the same office, the resulting plant is guaranteed to reflect the designs and drawings provided to the client.",
+        "title": "In-House Design and MEP"
       },
       {
-        "body": "Phased, off-hours installation and careful roof access keep operation theatres, wards, and outpatient services running normally while the plant is engineered and built above them.",
-        "title": "Minimal disruption to wards"
+        "body": "Solar energy solutions for hospitals are designed to match the current energy load of the client, and power output is predicted prior to contract signing.",
+        "title": "Yield Modelled Before Sale"
       },
       {
-        "body": "Every unit generated on your roof replaces a unit bought from the grid, cutting operating expenditure that would otherwise rise year after year across a 25-year plant life.",
-        "title": "Lower opex for decades"
-      },
-      {
-        "body": "DISCOM net-metering filings and statutory clearances are managed by our own team, kept off your administration's plate so commissioning stays predictable and on schedule.",
-        "title": "Compliance handled in-house"
+        "body": "We only recommend components of the highest quality such as REC and Rhine Solar modules, SolarEdge and Delta inverters, Havells switchgear and Solar-Log monitoring.",
+        "title": "Tier-1 Bill of Materials"
       }
     ],
     "sector": "Institutional",
     "faqHeading": "Hospital rooftop solar in Delhi — common questions",
     "faqs": [
       {
-        "a": "Yes. A hospital's peak load is largely daytime — diagnostics, HVAC, and cooling — which is precisely when grid-tied rooftop solar generates most. It offsets that demand while your DG and UPS continue to protect critical circuits at night and during outages.",
-        "q": "Is rooftop solar suitable for a hospital that runs 24x7?"
+        "a": "They provide single point of contact for the client as they provide engineering, procurement, construction, testing and commissioning services.",
+        "q": "What is the role of a solar EPC firm when designing a hospital project?"
       },
       {
-        "a": "Grid-tied solar operates in parallel with your backup, feeding daytime load first and drawing from the grid or generators only for the balance. We design the interface so protection schemes and critical loads remain fully intact throughout.",
-        "q": "How does solar installation for hospitals in Delhi work with existing DG and UPS?"
+        "a": "Generally not. Solar energy is usually used to offset some of the electricity used during the day with the remainder of the load covered by the electrical grid and on-site backup generators.",
+        "q": "Can hospitals be run solely on rooftop solar?"
       },
       {
-        "a": "We plan phased, off-hours work with controlled roof access so wards, theatres, and emergency services keep running. Structural and electrical work is sequenced to avoid clinical areas, and our in-house team coordinates directly with your facilities staff.",
-        "q": "Will installation disrupt clinical operations?"
+        "a": "The duration depends on several factors. We would provide more detailed information in our feasibility report.",
+        "q": "How long does installation of a system usually take?"
       },
       {
-        "a": "Savings depend on roof area, load, and tariff, but every unit generated replaces a grid unit and reduces opex for 25 years. We quantify this precisely for your site — request a free feasibility study and we will model your generation and payback.",
-        "q": "How much can a hospital save with rooftop solar?"
+        "a": "We use REC and Rhine solar modules, SolarEdge and Delta inverters, Havells switchgear and Solar-Log monitoring devices.",
+        "q": "What components do Sunprime use?"
       },
       {
-        "a": "Yes. We have delivered 15,000+ kWp across 43 commissioned plants, including large institutional and industrial rooftops, as an ISO 9001:2015-certified EPC firm with in-house design, Tier-1 equipment, and 25-year operations and maintenance.",
-        "q": "Is Sunprime experienced with large institutional solar in Delhi?"
+        "a": "Yes, eligibility depends on the location and policy of various state and federal agencies.",
+        "q": "Can hospitals get solar subsidies?"
+      },
+      {
+        "a": "The components of the system have various manufacturers' warranties. In addition, we also provide monitoring, evaluation and scheduled maintenance.",
+        "q": "What kind of support is provided after installation is complete?"
+      },
+      {
+        "a": "A dealer of panels will sell modules to customers. A Solar EPC Company for Hospitals is also responsible for complete engineering of the solar project, procuring the solar components, installation, testing and final plant commissioning.",
+        "q": "What's the difference between an EPC contractor and a panel dealer?"
       }
     ],
     "related": [
